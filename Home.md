@@ -10,7 +10,7 @@ The home page's purpose is to act as the main page of the application from which
 The home page's initial display is as follows:
 * Weather app name 
 * Three menu buttons: Search, Favourites, & Current Location
-After entering a current location on the 'Current Location' page (see 'Current Location' page of the user guide for more information), the home page will also display the current location name, time, weather icon, and temperature. This will be updated if the current location (in 'Current Location' page) is updated.
+After entering a current location on the 'Current Location' page (see 'Current Location' page of the user guide for more information) and reloading home page, the home page will also display the current location name, time, weather icon, and temperature. This will be updated if the current location (in 'Current Location' page) is updated.
 
 ### 4-Functionality 
 The three buttons function as follows:
