@@ -14,7 +14,7 @@ The 'Current Location' page is structured as follows:
 ### 3-Functionality 
 * Card displaying the current location details is updated every time the page is loaded
 * Card displaying current location weather is only visible if the user has set a current location
-* Card displaying current location weather is updated every time the user changes the current location
+* Card displaying current location weather is updated every time the user changes the current location, but page must be reloaded to see the updated card
 * If the Search Current Location Button is clicked it opens the search page
 * If the Clear Current Location Button is clicked the weather data for the current location is cleared and the current location weather card is not displayed. The current location weather card on the home page is also cleared
 * If the back button is clicked the user is brought back to the home page 
