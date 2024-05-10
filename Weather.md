@@ -1,6 +1,6 @@
 # User Guide -> Weather Page
 
-### 1-Page Purpose
+### 1-Purpose of the page
 The Weather page's purpose is to display weather information to the user based on the name of a city, which was entered by the user 
 
 ### 2-Page Structure
