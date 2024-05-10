@@ -1,6 +1,6 @@
 # User Guide -> Favourites Page
 
-### 1-Page Purpose
+### 1-Purpose of the page
 The Favourites page's purpose is to display the user's favourited locations' current weather
 
 ### 2-Page Structure 
