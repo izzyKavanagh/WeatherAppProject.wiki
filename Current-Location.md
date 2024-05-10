@@ -5,4 +5,4 @@ The Current Location page's purpose is to display the user's current location de
 
 ### 2-Page Structure 
 The 'Current Location' page is structured as follows:
-* 
+* Card displaying the user's current location details -> lat, long, 
