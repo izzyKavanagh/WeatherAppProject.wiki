@@ -9,10 +9,10 @@ The app is structured as five different pages: the home page, the search page, t
 * ionic version: 7.2.0
 * angular version: 17.3.7
 * Plug-ins: Geolocation 
-*APIs: 
-> https://openweathermap.org/current
-> https://openweathermap.org/forecast5
-> https://openweathermap.org/api/geocoding-api
+* APIs: 
+> * https://openweathermap.org/current
+> * https://openweathermap.org/forecast5
+> * https://openweathermap.org/api/geocoding-api
 
 
 
