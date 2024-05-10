@@ -10,4 +10,6 @@ The 'Search' page is structured as follows:
 * Search Button 
 
 ### 3- Functionality 
-The user enters the 
+*The user enters the name of a city and clicks the search button to search the API for the city name
+*If no city by that name is found by the API, then a pop-up error message is displayed and the user may use the search again
+*If a city by that name is found by the API, then the weather page is opened 
